@@ -1,4 +1,7 @@
 Welcome to Open source alternative!
 
 ## Proprietary vs Open source 
-Camtasia vs Kazam Launchpad Screen Recorder
+Camtasia _vs_ Kazam Launchpad Screen Recorder
+
+MATLAB _vs_ GNU Octave Programming or scientific computing
+
