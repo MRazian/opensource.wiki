@@ -5,7 +5,7 @@ Anyone welcome to contribute to this wiki.
 To faster search, we've classified related topics as following:
 
 * Open source [homegrown](https://github.com/MRazian/opensource/wiki/Open-source-homegrown-OSs) OS
-* Websites addressing open source and related topics
+* [Websites](https://github.com/MRazian/opensource/wiki/Websites) addressing open source and related topics
 * Open source development
 * Open source [alternative](https://github.com/MRazian/opensource/wiki/Open-source-alternative)
 * Open source license
