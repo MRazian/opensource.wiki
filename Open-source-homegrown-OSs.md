@@ -17,6 +17,8 @@ Developed by academics at the National University of Defense Technology since 20
 
 ## North Korea
 ### Red Star OS
+Development first starting in 1998 at the Korea Computer Center (KCC). An official version of Red Star OS 4.0 has been developed as of January 2019
+![Redstar3.0](https://upload.wikimedia.org/wikipedia/commons/2/29/Redstar3.0.png)
 
 ## Indonesia 
 ###  IGOS Nusantra Linux
