@@ -8,4 +8,4 @@ To faster search, we've classified related topics as following:
 * [Websites](https://github.com/MRazian/opensource/wiki/Websites) addressing open source and related topics
 * Open source development
 * Open source [alternative](https://github.com/MRazian/opensource/wiki/Open-source-alternative)
-* Open source license
+* Open source [license](https://github.com/MRazian/opensource/wiki/License)
