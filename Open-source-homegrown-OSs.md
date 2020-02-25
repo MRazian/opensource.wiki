@@ -5,6 +5,8 @@ This page lists national operating system, especially when they are Linux-based.
 ## India
 ###  BOSS (Bharat Operating System Solutions)
 
+[Here](https://opensource.com/government/15/8/india-adopts-open-source-policy), there exists a news entitled _India adopts a comprehensive open source policy_
+
 ## China
 ### Ubuntu Kylin
 
