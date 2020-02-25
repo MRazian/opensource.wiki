@@ -1,6 +1,6 @@
-Welcome to Open source homegrown OS
+Welcome to Open source homegrown OS page!
 
-You can easily add the homegrown OSs here
+This page lists national operating system, especially when they are Linux-based.
 
 ## India
 ###  BOSS (Bharat Operating System Solutions)
