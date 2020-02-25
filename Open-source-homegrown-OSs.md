@@ -10,9 +10,12 @@ You can easily add the homegrown OSs here
 
 ## Cuba
 ### Nova
+
 ## North Korea
 ### Red Star OS
+
 ## Indonesia 
 ###  IGOS Nusantra Linux
+
 ## Turkey 
 ### Pardus Linux
