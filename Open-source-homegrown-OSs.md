@@ -20,7 +20,8 @@ Developed by academics at the National University of Defense Technology since 20
 ### Nova
 [Nova](https://www.nova.cu/) is a user-friendly, desktop-oriented Linux distribution developed by the University of Computer Sciences in Havana, Cuba. In the product's early days the operating system was based on Gentoo Linux and Sabayon Linux, but starting from version 2.1 the developers have chosen Ubuntu as the base system. The project releases three separate editions - "Escritorio" (with GNOME Shell), "Ligero" (with a Nova-developed lightweight desktop called "Guano") and "Servidor" (a variant for servers). The goal of developing this OS is stated as _Developing for technological sovereignty, security, the sustainability of the nation_
 
-Download is available [here](http://repo.nova.cu/isos/nova-escritorio-6.0-amd64.iso)
+* Download is available [here](http://repo.nova.cu/isos/nova-escritorio-6.0-amd64.iso)
+* Migration [News](https://en.wikinews.org/wiki/Cuba_to_use_open-source_software) 
 ![Nova Operating System](https://distrowatch.com/images/ktyxqzobhgijab/nova.png)
 
 ## North Korea
