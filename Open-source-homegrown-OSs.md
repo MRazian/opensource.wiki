@@ -5,7 +5,7 @@ This page lists national operating system, especially when they are Linux-based.
 ## India
 ###  BOSS (Bharat Operating System Solutions)
 A Debian based Linux OS developed by C-DAC (a government owned organization for advanced computing development). 
-[Here](https://opensource.com/government/15/8/india-adopts-open-source-policy), there exists a news entitled _India adopts a comprehensive open source policy_
+[Here](https://opensource.com/government/15/8/india-adopts-open-source-policy), you can real about _India adopts a comprehensive open source policy_
 ![BOSS Operating System](https://2.bp.blogspot.com/-gswjUEJdtSA/T7eEkkNaaqI/AAAAAAAAALI/_j6kOiLXYWk/s1600/png_boss.png)
 
 
@@ -18,6 +18,10 @@ Developed by academics at the National University of Defense Technology since 20
 
 ## Cuba
 ### Nova
+[Nova](https://www.nova.cu/) is a user-friendly, desktop-oriented Linux distribution developed by the University of Computer Sciences in Havana, Cuba. In the product's early days the operating system was based on Gentoo Linux and Sabayon Linux, but starting from version 2.1 the developers have chosen Ubuntu as the base system. The project releases three separate editions - "Escritorio" (with GNOME Shell), "Ligero" (with a Nova-developed lightweight desktop called "Guano") and "Servidor" (a variant for servers). The goal of developing this OS is stated as _Developing for technological sovereignty, security, the sustainability of the nation_
+
+Download is available [here](http://repo.nova.cu/isos/nova-escritorio-6.0-amd64.iso)
+![Nova Operating System](https://distrowatch.com/images/ktyxqzobhgijab/nova.png)
 
 ## North Korea
 ### Red Star OS
@@ -31,3 +35,10 @@ Development first starting in 1998 at the Korea Computer Center (KCC). An offici
 ### Pardus Linux
 
 
+### Sources
+* OS homepages and Wikies
+* Q&A websites like Quora, Stack
+* Distrowatch
+* News websites
+* Social media like Reddit
+* Statistics websites like Alexa and Similarweb
