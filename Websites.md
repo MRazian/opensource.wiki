@@ -5,3 +5,6 @@
 List of Linux [adopters](https://en.wikipedia.org/wiki/List_of_Linux_adopters)
 
 ### https://opensource.com/
+
+### https://en.wikipedia.org/wiki/List_of_Linux_distributions
+List of Linux [distributions](https://en.wikipedia.org/wiki/List_of_Linux_distributions)
