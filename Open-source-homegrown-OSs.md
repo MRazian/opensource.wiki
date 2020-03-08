@@ -35,6 +35,11 @@ Development first starting in 1998 at the Korea Computer Center (KCC). An offici
 ## Turkey 
 ### Pardus Linux
 
+## Russia
+### Astra Linux,
+
+## Venezuela
+### Canaima
 
 ### Sources
 * OS homepages and Wikies
