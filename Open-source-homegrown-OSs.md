@@ -5,7 +5,7 @@ This page lists national operating system, especially when they are Linux-based.
 ## India
 ###  BOSS (Bharat Operating System Solutions)
 A Debian based Linux OS developed by C-DAC (a government owned organization for advanced computing development). 
-[Here](https://opensource.com/government/15/8/india-adopts-open-source-policy), you can real about _India adopts a comprehensive open source policy_
+[Here](https://opensource.com/government/15/8/india-adopts-open-source-policy), you can read more _India adopts a comprehensive open source policy_
 ![BOSS Operating System](https://2.bp.blogspot.com/-gswjUEJdtSA/T7eEkkNaaqI/AAAAAAAAALI/_j6kOiLXYWk/s1600/png_boss.png)
 
 
