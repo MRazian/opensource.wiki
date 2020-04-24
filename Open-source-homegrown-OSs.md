@@ -41,6 +41,12 @@ Development first starting in 1998 at the Korea Computer Center (KCC). An offici
 ## Venezuela
 ### Canaima
 
+## Iran
+### Parsix
+### Sharif Linux
+### Karamad
+### [Shabdix](https://distrowatch.com/table.php?distribution=shabdix) 
+
 ### Sources
 * OS homepages and Wikies
 * Q&A websites like Quora, Stack
